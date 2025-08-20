@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+output/
+artifacts/
+dist/
+id_set.json
+.demisto-sdk/
+.env*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
